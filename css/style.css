@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import url('variable.css');
+
+body {
+    margin: 0;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+.Header {
+    height: 80px;
+    background-color: var(--color-primario);
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.body {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: var(--spacing);
+}
+
+/* ===== INFORMACIÓN PERSONAL ===== */
+.personal_information_container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    padding: var(--spacing) 0;
+}
+
+.personal_information_container .image img {
+    width: 250px; /* tamaño controlado */
+    height: 250px; /* mismo valor para hacerlo cuadrado */
+    object-fit: cover; /* recorta la imagen manteniendo proporción */
+    border-radius: 50%; /* forma circular */
+    border: 4px solid var(--color-acento); /* borde decorativo */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* sombra suave */
+}
+.personal_information_container .information h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.personal_information_container .information h2 {
+    color: var(--color-acento);
+    font-weight: 600;
+}
+
+/* ===== PORTAFOLIO ===== */
+.portfolio_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.portfolio_container h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.portfolio_container p {
+    font-size: 0.95rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    padding: 1rem;
+    text-align: center;
+}
+
+.information,
+.portfolio_container > div {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.6s ease-out;
+}
+
+.information.visible,
+.portfolio_container > div.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Contenedor base del portafolio */
+.portfolio_container .Colintegrales,
+.portfolio_container .Frogmedia,
+.portfolio_container .Kialma,
+.portfolio_container .Dionisio,
+.portfolio_container .Dungeons_Of_Destiny,
+.portfolio_container .optimizador_de_imagen {
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+    width: 100%;
+    height: 200px; /* altura inicial */
+    transition: all 0.4s ease;
+}
+
+/* Imagen dentro del contenedor */
+.portfolio_container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* recorta para llenar */
+    transition: all 0.4s ease;
+}
+
+/* Hover: el contenedor crece */
+.portfolio_container .Colintegrales:hover,
+.portfolio_container .Frogmedia:hover,
+.portfolio_container .Kialma:hover,
+.portfolio_container .Dionisio:hover,
+.portfolio_container .Dungeons_Of_Destiny:hover,
+.portfolio_container .optimizador_de_imagen:hover {
+    height: 1100px; /* tamaño más grande */
+}
+
+/* La imagen se adapta al nuevo tamaño del contenedor */
+.portfolio_container .Colintegrales:hover img,
+.portfolio_container .Frogmedia:hover img,
+.portfolio_container .Kialma:hover img,
+.portfolio_container .Dionisio:hover img,
+.portfolio_container .Dungeons_Of_Destiny:hover img,
+.portfolio_container .optimizador_de_imagen:hover img {
+    object-fit: contain; /* muestra la imagen entera */
+}

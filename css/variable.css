@@ -1,0 +1,16 @@
+:root {
+    /* 🎨 Colores principales */
+    --color-primario: #1a1a1a;
+    --color-secundario: #ffffff;
+    --color-acento: #ff4b2b;
+    --color-texto: #333333;
+
+    /* 🖋 Tipografía */
+    --fuente-principal: 'Poppins', sans-serif;
+    --fuente-secundaria: 'Montserrat', sans-serif;
+
+    /* 📏 Tamaños */
+    --max-width: 1200px;
+    --spacing: 1rem;
+    --radius: 8px;
+}
